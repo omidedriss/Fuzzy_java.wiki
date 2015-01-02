@@ -1,5 +1,5 @@
 Welcome to the Fuzzy_java wiki!
-Fuzzy Control
+**### Fuzzy Control**
 Fuzzy Control means the open and closed-loop control of technical processes, including the
 processing of measured values, which is based on the use of fuzzy rules and their processing with
 the help of Fuzzy Logic.
